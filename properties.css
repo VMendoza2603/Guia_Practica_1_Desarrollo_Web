@@ -1,0 +1,19 @@
+:root {
+    --color-bg: #f0f2f5;
+    --color-white: #fff;
+    --color-text: #333;
+    --color-label: #555;
+    --color-border: #ddd;
+    --color-primary: #007bff;
+    --color-primary-hover: #0056b3;
+    --color-primary-focus: rgba(0, 123, 255, 0.25);
+    --font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    --border-radius: 8px;
+    --border-radius-sm: 4px;
+    --shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    --spacing-sm: 0.5rem;
+    --spacing-md: 1rem;
+    --spacing-lg: 1.5rem;
+    --spacing-xl: 2rem;
+    --max-width: 400px;
+}
